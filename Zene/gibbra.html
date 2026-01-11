@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gibbra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stilusgibbra.css">
+</head>
+<body>
+    <header>
+
+    <div class="nav">  
+        <li><a href="main.html">vissza</a></li>
+    </div>
+    <div class ="cim">
+        <h1 class="hero-old">Gibbra</h1>
+    </div>
+    </header>
+    <div class="kepek">
+        <img src="Bruno.jpg" alt="Gibbra képe">
+    </div>
+    <div class="szoveg">
+    <p>Ha a csapat a motor, akkor Gibbra az üzemanyag és a turbó egyszerre. Nem csak „beateket gyárt”; ő építi fel azt a hangzásvilágot, amiben a többiek létezni tudnak. Precizitása már-már mániákus, de a végeredmény mindig magáért beszél: súlyos basszusok, kristálytiszta magasak és olyan sötét atmoszféra, ami azonnal beszippant. Ő az, aki az utolsó pillanatban is hozzátesz egy olyan effektet, amitől a track nemcsak szól, hanem üt.</p>
+    </div>
+    <div class="audio-player" style="text-align:center; margin: 1rem 0;">
+            <button id="playBtn" type="button">Young</button>
+            <audio id="siteAudio" src="magyar.mp3"></audio>
+        </div>
+
+        <script>
+            const audio = document.getElementById('siteAudio');
+            const btn = document.getElementById('playBtn');
+            btn.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play();
+                    btn.textContent = 'Young';
+                } else {
+                    audio.pause();
+                    btn.textContent = 'Feledékeny';
+                }
+            });
+            audio.addEventListener('ended', () => btn.textContent = 'Play');
+        </script>
+</body>
+</html>

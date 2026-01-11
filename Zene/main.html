@@ -1,0 +1,74 @@
+    <!DOCTYPE html>
+    <html lang="hu">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Young & Feledékeny">
+        <meta name="description" content="Young & Feledékeny — Giga, Bigiri, Gibbra, Mazza: magyar underground előadók, zene és koncertek.">
+        <meta name="keywords" content="Giga, Bigiri, Gibbra, Mazza, Young & Feledékeny, magyar underground, koncertek, zene">
+        <meta property="og:title" content="Young & Feledékeny — Előadók">
+        <meta property="og:description" content="Giga, Bigiri, Gibbra, Mazza: magyar underground előadók.">
+        <meta property="og:image" content="hatter.avif">
+        <meta property="og:type" content="website">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Young & Feledékeny — Előadók">
+        <meta name="twitter:description" content="Giga, Bigiri, Gibbra, Mazza: magyar underground előadók.">
+        <link rel="canonical" href="main.html">
+        <link rel="stylesheet" href="stilus.css">
+        <title>Előadók — Young & Feledékeny</title>
+    </head>
+    <body>
+        <header>
+        <div class ="cim">
+            <h1 class="hero-title">Young & Feledékeny</h1>
+        </div>
+
+        <div class="nevek">
+
+            <li><a href="bigiri.html">Bigiri</a></li>
+            <li><a href="gibbra.html">Gibbra</a></li>
+            <li><a href="giga.html">Giga</a></li>
+            <li><a href="mazza.html">Mazza</a></li>
+    </header>
+            
+            
+        </div>
+        <div class="kepek">
+            <img src="bigiri.jpg" alt="Bigiri képe">
+            <img src="Bruno.jpg" alt="Gibbra képe">
+            <img src="Giga.jpg" alt="Giga képe" class="push-right">
+            <img src="Mazza.jpg" alt="Mazza képe">
+            </div> 
+
+        <div class="poster-wall">
+            <div class="poster">Y&amp;F<br><span>Young</span></div>
+            <div class="poster poster--small">New Drop</div>
+            <div class="poster poster--tilt">Feledékeny</div>
+        </div>
+            
+        <div class="szoveg">
+        <p>Young & Feledékeny egy új hullám ami érkezik nagy erőkkel, hogy meghóditsa magyar undergroundot</p>
+        </div>
+
+        <div class="audio-player" style="text-align:center; margin: 1rem 0;">
+            <button id="playBtn" type="button">Play</button>
+            <audio id="siteAudio" src="Blaha.mp3"></audio>
+        </div>
+
+        <script>
+            const audio = document.getElementById('siteAudio');
+            const btn = document.getElementById('playBtn');
+            btn.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play();
+                    btn.textContent = 'Young';
+                } else {
+                    audio.pause();
+                    btn.textContent = 'Feledékeny';
+                }
+            });
+            audio.addEventListener('ended', () => btn.textContent = 'Play');
+        </script>
+
+    </body>
+    </html>

@@ -1,0 +1,71 @@
+
+body {
+    font-family: 'Segoe UI',Tahoma,Verdana,sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-image: url("kepek/havas.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-color: #222;
+    color: #fff;
+}
+
+
+.tarolo {
+    max-width: 1024px; 
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header { 
+    background: #6c9ccc;
+    color: white;
+    padding: 20px;
+    text-align: center; 
+}
+nav { 
+    background: #34495e;
+    padding: 10px; 
+}
+nav ul { 
+    list-style: none;
+    padding: 0; 
+    margin: 0; 
+}
+nav li { 
+    display: inline-block; 
+    margin-right: 15px; 
+}
+nav a { 
+    color: white; 
+    text-decoration: none; 
+    font-weight: bold; 
+    display: inline-block; 
+    padding: 6px 8px; }
+
+main { 
+    background: #fff; 
+    color: #222; 
+    padding: 18px; 
+    min-height: 500px; 
+    border-radius: 6px;
+}
+footer { 
+    background: #6c9ccc; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; }
+
+@media (max-width: 600px) {
+    nav li { display: block; margin: 8px 0; }
+    nav a { display: block; text-align: center; }
+    main { min-height: 400px; padding: 16px; }
+}
+
+.kep img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    float: right;
+}

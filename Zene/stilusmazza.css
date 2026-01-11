@@ -1,0 +1,73 @@
+
+
+:root{ --bg-black:#000; --ink:#ffffff; --accent:#bfbfbf; }
+
+
+html,body{height:100%;margin:0;padding:0;background:#000;color:var(--ink);font-family:'Merriweather', serif;}
+
+
+body::before{
+  content:"";
+  position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image: url('mazzahatter.jpg');
+  background-size: cover; background-position: center center; background-attachment: fixed;
+  filter: grayscale(100%) contrast(1.1) brightness(.08) saturate(.2) blur(1px);
+}
+
+
+body::after{ content:''; 
+  position:fixed; 
+  inset:0; z-index:2; 
+  pointer-events:none; 
+  background-image: linear-gradient(transparent 40%, rgba(255,255,255,0.02) 41%); 
+  mix-blend-mode: overlay; 
+  opacity:0.18; 
+}
+
+
+
+body > * { position:relative; z-index:3; padding:0.6rem; }
+
+
+.hero-dark{ font-family:'Cinzel', serif; 
+  font-weight:700; 
+  font-size:clamp(2rem,6vw,3.75rem); 
+  text-transform:uppercase; 
+  letter-spacing:0.06em; 
+  color:var(--ink); text-align:center; margin:0; padding:0.2rem 0; 
+  text-shadow: 0 2px 0 rgba(0,0,0,0.8), 0 8px 28px rgba(0,0,0,0.7);
+}
+
+
+
+.kepek{ display:flex; 
+  gap:12px; 
+  justify-content:center; 
+  align-items:center; 
+  flex-wrap:wrap; 
+  margin:0.5rem 0; }
+.kepek img{ width:220px; height:auto; margin:6px; border:3px solid #000; background:#fff; padding:6px; filter:grayscale(100%) contrast(1.15) brightness(.95); box-shadow: 0 12px 30px rgba(0,0,0,0.7); transition: transform .18s ease, filter .18s ease; }
+.kepek img:hover{ transform: translateY(-6px) scale(1.03); filter:grayscale(100%) contrast(1.25) brightness(.98); }
+
+.szoveg{ max-width:720px; margin:0 auto; font-size:1.25rem; line-height:1.6; color:#e9e6e4; text-align:center; background: rgba(0,0,0,0.6); padding:1rem 1.25rem; border-left:6px solid #2b2b2b; position:relative; font-family:'Cinzel', serif; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; box-shadow: inset 0 -1px 0 rgba(255,255,255,0.02), 0 12px 36px rgba(0,0,0,0.75); }
+
+
+.szoveg::before{ content:"†"; position:absolute; left:14px; top:-14px; font-size:32px; color:rgba(255,255,255,0.06); transform:rotate(-18deg); }
+.szoveg::after{ content:""; position:absolute; left:50%; transform:translateX(-50%); bottom:-10px; width:60%; height:3px; background:#2b0000; opacity:0.65; border-radius:2px; }
+
+
+.szoveg p{ margin:0; font-size:inherit; font-weight:inherit; font-family:inherit; letter-spacing:inherit; }
+
+
+@media (max-width:700px){ .szoveg{ max-width:92%; font-size:1rem; padding:0.8rem 1rem; } .szoveg::before{ left:8px; top:-10px; font-size:22px } .szoveg::after{ bottom:-8px; height:2px } }
+
+
+#playBtn{ font-family:'Merriweather', serif; font-weight:700; font-size:1rem; padding:0.6rem 1rem; background:#000; color:var(--ink); border:2px solid var(--ink); border-radius:2px; box-shadow: 0 10px 20px rgba(0,0,0,0.7); cursor:pointer; }
+#playBtn:hover{ transform: translateY(-2px); box-shadow: 0 16px 32px rgba(0,0,0,0.8); }
+
+
+.nav li{ list-style:none; margin:0.2rem 0; font-size:1rem; color:var(--accent); }
+.nav li a{ color:var(--ink); text-decoration:none; border-bottom:1px dashed rgba(255,255,255,0.04); }
+
+@media (max-width:700px){ .kepek img{ width:140px; } .hero-dark{ font-size:clamp(1.6rem,7vw,2.2rem);} .szoveg{ font-size:1rem; padding:0.6rem; } }
+

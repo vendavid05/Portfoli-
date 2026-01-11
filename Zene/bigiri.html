@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bigiri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;700&family=Rubik:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stilusbigiri.css">
+    <header>
+
+    <div class="nav">  
+        <li><a href="main.html">vissza</a></li>
+    </div>
+    <div class ="cim">
+        <h1 class="hero-moon">Bigiri</h1>
+    </div>
+    </header>
+    <div class="kepek">
+        <img src="Bigiri.jpg" alt="Bigiri képe">
+        <img src="Bigiri1.jpg" alt="Bigiri képe">
+    </div>
+    <div class="szoveg">
+        <p>Bigiri a csapatban az a oszlop, aki visszahozza a betonkemény alapokat és a klasszikus utcai attitűdöt a zenéi hangzásba. Nyers szövegelésre és az ütemek súlyára helyezi a fókuszt. A Spotify-on is látható profilja egyfajta "modern-old-school" életérzést közvetít. Zenéiben ott lüktet a klasszikus hip-hop szigorúsága. Nála nincsenek felesleges díszítések, csak a tiszta technika és az az őszinte stílus, ami a valódi underground sajátja.</p>
+    </div>
+    <div class="audio-player" style="text-align:center; margin: 1rem 0;">
+            <button id="playBtn" type="button">Young</button>
+            <audio id="siteAudio" src="drház.mp3"></audio>
+        </div>
+
+        <script>
+            const audio = document.getElementById('siteAudio');
+            const btn = document.getElementById('playBtn');
+            btn.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play();
+                    btn.textContent = 'Young';
+                } else {
+                    audio.pause();
+                    btn.textContent = 'Feledékeny';
+                }
+            });
+            audio.addEventListener('ended', () => btn.textContent = 'Play');
+        </script>
+</body>
+</html>

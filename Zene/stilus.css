@@ -1,0 +1,176 @@
+.cim {
+    background-color: transparent;
+  padding: 20px;
+  text-align: center;    
+  box-shadow: rgb(128, 0, 128);
+}
+
+
+.hero-title{
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    margin: 0;
+    padding: 0.35rem 0.9rem;
+    background: linear-gradient(90deg, rgb(196, 17, 187), rgb(109, 15, 78));
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 6px 18px rgba(116, 22, 95, 0.45);
+    backdrop-filter: blur(4px);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.hero-title:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgb(218, 25, 192);
+}
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+ 
+  background-image: url("hattermain.avif");
+
+
+  background-size: cover;
+
+  background-position: center center;
+
+ 
+  background-attachment: fixed;
+
+  
+  background-color: #222;
+
+  color: #fff;
+}
+
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;                
+  background: rgba(0,0,0,0.35);
+  pointer-events: none;   
+  z-index: 0;
+}
+body > * {
+  position: relative;
+  z-index: 1;
+  padding: 0.6rem;
+}
+
+.nevek{
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.nevek li{
+    list-style: none;
+    margin: 0.3rem 0;
+}
+
+.nevek a{
+    font-size: inherit;  
+    color: inherit;
+    text-decoration: none;
+}
+.kepek{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0.5rem 0;
+} 
+.kepek img{
+    width: 200px;
+    height: auto;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgb(85, 2, 85);
+}
+.kepek img.push-right{
+    margin-left: auto;
+}
+.kepek2 img{
+    width: 200px;
+    height: auto;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: right;
+}
+.szoveg p{
+    font-size: 25px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+    text-align: center;
+    font-weight: 500;
+} 
+#playBtn{
+    font-size: 1.25rem;
+    padding: 0.75rem 1.25rem;
+    font-weight: 700;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: 2px solid rgba(255,255,255,0.18);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+#playBtn:hover{
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+}
+
+#playBtn:active{
+    transform: scale(0.98);
+}
+
+
+.audio-player{ text-align:center; margin:0.4rem 0; }
+
+
+:root{ --accent-purple:#6f3fa2; --accent-lilac:#b99fe0; }
+
+
+.hero-title{
+  background: linear-gradient(90deg, rgba(111,63,162,0.95), rgba(185,159,224,0.9));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  text-shadow: 0 6px 12px rgba(79,31,94,0.22);
+}
+
+
+body::before{
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(111,63,162,0.06) 0 90px, transparent 90px 0%),
+    linear-gradient(90deg, transparent calc(100% - 90px), rgba(185,159,224,0.05) calc(100% - 90px) 100%),
+    rgba(0,0,0,0.35);
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+.kepek img{
+  box-shadow: 0 8px 20px rgba(79,31,94,0.25);
+}
+
+
+.poster-wall{ display:flex; justify-content:center; gap:14px; margin:0.4rem 0; flex-wrap:wrap; } 
+.poster{ background: linear-gradient(180deg, rgba(111,63,162,0.16), rgba(185,159,224,0.06)); color:#fff; padding:12px 16px; border-radius:8px; transform: rotate(-6deg); box-shadow: 8px 12px 28px rgba(0,0,0,0.45); border:1px solid rgba(255,255,255,0.04); font-weight:700; text-align:center; min-width:110px; }
+.poster span{ display:block; font-size:0.85rem; opacity:0.9; margin-top:6px; font-weight:400 }
+.poster--small{ transform: rotate(4deg); padding:8px 10px; font-size:0.92rem; }
+.poster--tilt{ transform: rotate(8deg); }
+
+@media (max-width:600px){ .poster{ transform:none; min-width:88px; padding:10px } .poster-wall{ gap:8px } }

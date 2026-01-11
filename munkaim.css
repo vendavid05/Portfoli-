@@ -1,0 +1,133 @@
+
+body {
+    font-family: 'Segoe UI',Tahoma,Verdana,sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-image: url("kepek/havas.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-color: #222;
+    color: #fff;
+}
+
+
+.tarolo {
+    max-width: 1024px; 
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+header { 
+    background: #6c9ccc;
+    color: white;
+    padding: 20px;
+    text-align: center; 
+}
+nav { 
+    background: #34495e;
+    padding: 10px; 
+
+}
+nav ul { 
+    list-style: none;
+    padding: 0; 
+    margin: 0; 
+}
+nav li { 
+    display: inline-block; 
+    margin-right: 15px; 
+}
+nav a { 
+    color: white; 
+    text-decoration: none; 
+    font-weight: bold; 
+    display: inline-block; 
+    padding: 6px 8px; }
+
+main { 
+    background: linear-gradient(rgba(255,255,255,0.85), rgba(255, 255, 255, 0)), url("kepek/Hatterkepes.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #222; 
+    padding: 18px; 
+    min-height: 500px; 
+    border-radius: 6px;
+}
+main p {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+main h2 {
+    color: #333;
+    text-align: center;
+    font-size: 50px;
+}
+
+main p {
+    margin-top: 48px;
+    text-align:center;
+}
+footer { 
+    background: #6c9ccc; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; }
+
+@media (max-width: 600px) {
+    nav li { display: block; margin: 8px 0; }
+    nav a { display: block; text-align: center; }
+    main { min-height: 400px; padding: 16px; }
+}
+
+
+.munkak {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 18px;
+}
+
+.munkakepe {
+    width: 160px;
+    text-align: center;
+}
+
+.munkakepe img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.munkakepe h3 {
+    margin: 8px 0 0;
+    font-size: 0.95rem;
+}
+
+.munkakepe a { 
+    color: inherit; 
+    text-decoration: none;
+ }
+.munkakepe a:hover { 
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .munkakepe { width: 46%; }
+    .munkakepe img { width: 100%; height: 160px; }
+}
+
+@media (max-width: 380px) {
+    .munkakepe { width: 100%; }
+    .munkakepe img { height: 220px; }
+}

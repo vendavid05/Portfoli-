@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mazza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stilusmazza.css">
+</head>
+<body>
+    <header>
+
+    <div class="nav">  
+        <li><a href="main.html">vissza</a></li>
+    </div>
+    <div class ="cim">
+        <h1 class="hero-dark">M4ZZA</h1>
+    </div>
+    </header>
+    <div class="kepek">
+        <img src="Mazza.jpg" alt="Mazza képe">
+        <img src="Mazza1.jpg" alt="Mazza képe">
+    </div>
+    <div class="szoveg">
+        <p>M4ZZA az árnyékból mozgatja a szálakat. Ő a csapat sötét motorja, aki a hangzást a dark-alter és az industrial underground peremére tolja. Zenéje nem a csillogásról szól, hanem a torzított basszusokról, a ködös atmoszféráról és a fojtogatóan őszinte vibe-okról.</p>
+    </div>
+    <div class="audio-player" style="text-align:center; margin: 1rem 0;">
+            <button id="playBtn" type="button">Young</button>
+            <audio id="siteAudio" src="mazza.mp3"></audio>
+        </div>
+
+        <script>
+            const audio = document.getElementById('siteAudio');
+            const btn = document.getElementById('playBtn');
+            btn.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play();
+                    btn.textContent = 'Young';
+                } else {
+                    audio.pause();
+                    btn.textContent = 'Feledékeny';
+                }
+            });
+            audio.addEventListener('ended', () => btn.textContent = 'Play');
+        </script>
+    
+</body>
+</html>

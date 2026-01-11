@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giga</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rubik:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stulisgiga.css">
+</head>
+<body>
+     <header>
+
+    <div class="nav">  
+        <li><a href="main.html">vissza</a></li>
+        </div>
+    <div class ="cim">
+        <h1 class="hero-title">Giga</h1>
+    </div>
+    </header>
+    <div class="kepek">
+        <img src="Giga1.jpg" alt="Giga képe">
+        <img src="Giga2.jpg" alt="Giga képe">
+    </div>
+    <div class="szoveg">
+        <p>A magyar underground egyik legfrissebb hangja. Giga jellegzetessége a post-genre: a zenéje egy robbanásveszélyes mix, ahol a letisztult pluggnB dallamok találkoznak a nyers trap energiákkal és némi ironikus popkulturális esztétikával.</p>
+        
+        <div class="audio-player" style="text-align:center; margin: 1rem 0;">
+            <button id="playBtn" type="button">Young</button>
+            <audio id="siteAudio" src="Giga.mp3"></audio>
+        </div>
+
+        <script>
+            const audio = document.getElementById('siteAudio');
+            const btn = document.getElementById('playBtn');
+            btn.addEventListener('click', () => {
+                if (audio.paused) {
+                    audio.play();
+                    btn.textContent = 'Young';
+                } else {
+                    audio.pause();
+                    btn.textContent = 'Feledékeny';
+                }
+            });
+            audio.addEventListener('ended', () => btn.textContent = 'Play');
+        </script>
+    </div>
+</body>
+</html>
